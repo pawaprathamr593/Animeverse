@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animeverse</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+<style>
+  .card{
+    width: 14rem !important;
+    margin-top: 20px;
+  }
+  .card img{
+    height: 300px;
+  }
+ 
+  .card:hover{
+    transform: scale(1.1);
+  }
+#contactusimg{
+  width: 100%;
+}
+
+</style>
+</head>
+<body class="bg-dark text-white">
+    <nav class="navbar navbar-dark bg-dark fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">Animeverse</a>
+    <form class="d-flex" role="search">
+        <input class="form-control me-2 " type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasDarkNavbar" aria-controls="offcanvasDarkNavbar" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="offcanvas offcanvas-end text-bg-dark" tabindex="-1" id="offcanvasDarkNavbar" aria-labelledby="offcanvasDarkNavbarLabel">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title" id="offcanvasDarkNavbarLabel">Animeverse</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Anime</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Media</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Help</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</nav>
+<div id="carouselExampleInterval" class="carousel slide" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    <div class="carousel-item active" data-bs-interval="3000">
+      <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/e1f72ba0-a2b3-4808-a2f9-4691377a83be/dfimfgk-4316f670-6859-4209-a68f-c356fc0d4e96.png/v1/fill/w_1280,h_720,q_80,strp/anime_by_saiyanking02_dfimfgk-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9NzIwIiwicGF0aCI6IlwvZlwvZTFmNzJiYTAtYTJiMy00ODA4LWEyZjktNDY5MTM3N2E4M2JlXC9kZmltZmdrLTQzMTZmNjcwLTY4NTktNDIwOS1hNjhmLWMzNTZmYzBkNGU5Ni5wbmciLCJ3aWR0aCI6Ijw9MTI4MCJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.cC3Yv4nvit_TomBsYmNLLITKL6aQJseV9r2BCTee9R8" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item" data-bs-interval="2000">
+      <img src="https://hindianimeworld.kab.page/_astro/image-19054-d097e548231eb6c8d6f6f858aa9c7c4f.4b5CHEi4_1Badns.webp" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item" data-bs-interval="2000">
+      <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/5d2f751b-0791-4cb6-a646-8cfecd441a73/dfyc37k-1836ec7c-5ba4-4cf4-ae8e-8b04eba3e555.png/v1/fill/w_1194,h_669,q_70,strp/cute_anime_girl_beautiful_background_wallpaper_4_by_nwawalrus_dfyc37k-pre.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9ODE2IiwicGF0aCI6IlwvZlwvNWQyZjc1MWItMDc5MS00Y2I2LWE2NDYtOGNmZWNkNDQxYTczXC9kZnljMzdrLTE4MzZlYzdjLTViYTQtNGNmNC1hZThlLThiMDRlYmEzZTU1NS5wbmciLCJ3aWR0aCI6Ijw9MTQ1NiJ9XV0sImF1ZCI6WyJ1cm46c2VydmljZTppbWFnZS5vcGVyYXRpb25zIl19.LtBdlG45biX7-YNkUMk8rA87KiE2wachm6gGiSID00w" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleInterval" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<!-- content -->
+<div class="container">
+  <h2 class="text-center p-4">-----Popular Show's-----</h2>
+<div class="row">
+  <div class="col-3">
+    <div class="card" style="width: 14rem;">
+  <img src="https://tse3.mm.bing.net/th/id/OIP.WRydn_L1G4PYtTpc1Hw8gwHaLH?rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="...">
+  
+    </div>
+  </div>
+  <div class="col-3">
+    <div class="card" style="width: 14rem;">
+      <img src="https://m.media-amazon.com/images/I/71DRngOUBAS._AC_SL1024_.jpg" class="card-img-top" alt="...">
+  
+    </div>
+  </div>
+  <div class="col-3">
+    <div class="card" style="width: 14rem;">
+  <img src="https://i.pinimg.com/736x/66/25/07/6625071658873a3b99f0d44245b3844c.jpg" class="card-img-top" alt="...">
+   </div>
+  </div>
+  <div class="col-3">
+    <div class="card" style="width: 14rem;">
+  <img src="https://i.pinimg.com/originals/1c/c3/ab/1cc3ab67524b864d061f5d1e631adcbf.jpg" class="card-img-top" alt="...">
+    </div>
+  </div>
+
+  <div class="col-3">
+    <div class="card" style="width: 14rem;">
+  <img src="https://i.etsystatic.com/28004904/r/il/2ce0ea/3614208955/il_fullxfull.3614208955_a0wh.jpg" class="card-img-top" alt="...">
+   </div>
+  </div>
+  <div class="col-3">
+    <div class="card" style="width: 14rem;">
+  <img src="https://image.tmdb.org/t/p/original/rgHWkZVyvxMBOSYgj585pIx6qAn.jpg" class="card-img-top" alt="...">
+   </div>
+  </div>
+  <div class="col-3">
+    <div class="card" style="width: 14rem;">
+  <img src="https://i.etsystatic.com/28911785/r/il/80b9e0/3206393763/il_1588xN.3206393763_2yfr.jpg" class="card-img-top" alt="...">
+   </div>
+  </div>
+  <div class="col-3">
+    <div class="card" style="width: 14rem;">
+  <img src="https://th.bing.com/th/id/R.cba63acc8bf48d0942a67fd02a0b0249?rik=YZB9h2eOoA02eA&riu=http%3a%2f%2fimg.auctiva.com%2fimgdata%2f1%2f6%2f7%2f4%2f5%2f8%2f2%2fwebimg%2f843017159_o.jpg&ehk=yfArozWLsqbGcHxsP72mvFcVIh1wZHpTh2SbfhLowAE%3d&risl=&pid=ImgRaw&r=0" class="card-img-top" alt="...">
+   </div>
+  </div>
+
+  <div class="col-3"
+  ><div class="card" style="width: 14rem;">
+  <img src="https://i.pinimg.com/736x/44/f0/bf/44f0bf3575c8bccf206950a41ee66f05.jpg" class="card-img-top" alt="...">
+   </div>
+  </div>
+  <div class="col-3">
+    <div class="card" style="width: 14rem;">
+  <img src="https://i.pinimg.com/originals/35/ab/3e/35ab3e675e615428933694a33c0771e2.jpg" class="card-img-top" alt="...">
+   </div>
+  </div>
+  <div class="col-3">
+    <div class="card" style="width: 14rem;">
+  <img src="https://wallpaperaccess.com/full/7938829.jpg" class="card-img-top" alt="...">
+   </div>
+  </div>
+  <div class="col-3">
+    <div class="card" style="width: 14rem;">
+  <img src="https://s.ecrater.com/stores/426122/5a68e7ca25531_426122b.jpg" class="card-img-top" alt="...">
+   </div>
+  </div>
+</div>
+<nav aria-label="...">
+  <ul class="pagination justify-content-center pt-5 bg-dark  ">
+    <li class="page-item"><a href="#" class="page-link bg-dark">Previous</a></li>
+    <li class="page-item active"><a class="page-link bg-secondary" href="#">1</a></li>
+    <li class="page-item ">
+      <a class="page-link bg-dark" href="#" aria-current="page">2</a>
+    </li>
+    <li class="page-item "><a class="page-link bg-dark" href="#">3</a></li>
+    <li class="page-item"><a class="page-link bg-dark" href="#">Next</a></li>
+  </ul>
+</nav>
+</div>
+
+<!-- get in touch  -->
+<div class="container">
+  <h3 class="text-center p-3">-----Get in Touch-----</h3>
+  <div class="row">
+    <div class="col-6">
+      <img src="https://www.japannihon.com/wp-content/uploads/2024/12/34007-what-makes-an-anime-anime-1024x796.jpg" alt="" id="contactusimg">
+    </div>
+    <div class="col-6">
+      <div class="mb-3">
+  <label for="exampleFormControlInput1" class="form-label">Your Name</label>
+  <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="Enter your Name">
+</div>
+      <div class="mb-3">
+  <label for="exampleFormControlInput1" class="form-label">Email address</label>
+  <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="name@example.com">
+</div>
+<div class="mb-3">
+  <label for="exampleFormControlTextarea1" class="form-label">Your Messege</label>
+  <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+</div>
+<div class="text-center m-5">
+<button class="btn btn-primary">Submit</button>
+</div>
+    </div>
+  </div>
+</div>
+<!-- footer -->
+
+<div class="text-center m-5 text-white">
+  <a href="#" class="nev-link mb-3 hov text-white" aria-current="page" style="font-size: 30px;"><i class="bi bi-arrow-up-circle"></i></a>
+    <ul class="nav justify-content-center text-white ">
+      <li class="nav-item">
+        <a class="nav-link text-white" href="#" data-bs-toggle="modal" data-bs-target="#exampleModal">A-Z List</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link text-white" href="#" data-bs-toggle="modal" data-bs-target="#exampleModal">Recently added</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link text-white" href="#" data-bs-toggle="modal" data-bs-target="#exampleModal">Most Watch</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link text-white" href="#" data-bs-toggle="modal" data-bs-target="#exampleModal">FAQ</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link text-white" href="#" data-bs-toggle="modal" data-bs-target="#exampleModal">Upcoming</a>
+      </li>
+   </ul>
+  <div class="card-body">
+    <h5 class="card-title text-danger">-----Animeverse-----</h5>
+    <p class="card-text">Copyright © Animeverse.All right reserved </p>
+  </div>
+</div>
+
+<!-- Button trigger modal -->
+<!-- <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+  Launch demo modal
+</button> -->
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true" data-bs-theme="dark">
+  <div class="modal-dialog ">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Animeverse</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close" ></button>
+      </div>
+      <div class="modal-body">
+        <h4>This Model is Launching Soon!!!</h4>
+      </div>
+      <!-- <div class="modal-footer">
+        <button type="button" class="btn btn-primary" data-bs-dismiss="modal">Close</button>
+      </div> -->
+    </div>
+  </div>
+</div>
+</body>
+</html>
